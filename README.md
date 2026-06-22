@@ -23,6 +23,7 @@ We have organized the projects into the following categories:
 - [React](https://github.com/facebook/react) - A declarative JavaScript library for building user interfaces.
 - [Vue.js](https://github.com/vuejs/vue) - The Progressive JavaScript Framework.
 - [Django](https://github.com/django/django) - The web framework for perfectionists with deadlines.
+- [UnfoldCMS](https://github.com/hpakdaman/unfoldcms) - Self-hosted Laravel 12 + React 19 CMS with built-in blog, headless REST API v1, and admin panel.
 
 ### **Artificial Intelligence & Machine Learning**
 - [TensorFlow](https://github.com/tensorflow/tensorflow) - An open-source library for machine learning and deep learning.
