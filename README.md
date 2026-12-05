@@ -23,6 +23,7 @@ We have organized the projects into the following categories:
 - [React](https://github.com/facebook/react) - A declarative JavaScript library for building user interfaces.
 - [Vue.js](https://github.com/vuejs/vue) - The Progressive JavaScript Framework.
 - [Django](https://github.com/django/django) - The web framework for perfectionists with deadlines.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Django website monitoring application with uptime history, TLS and domain expiry checks, and public status pages.
 
 ### **Artificial Intelligence & Machine Learning**
 - [TensorFlow](https://github.com/tensorflow/tensorflow) - An open-source library for machine learning and deep learning.
